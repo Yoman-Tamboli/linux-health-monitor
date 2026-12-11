@@ -1,0 +1,6 @@
+Dec  9 10:12:01 server sshd[2210]: Accepted publickey for ubuntu from 10.0.0.5 port 54321 ssh2
+Dec  9 10:15:02 server sshd[2241]: Failed password for root from 203.0.113.42 port 41102 ssh2
+Dec  9 10:15:04 server sshd[2242]: Failed password for root from 203.0.113.42 port 41105 ssh2
+Dec  9 10:15:06 server sshd[2243]: Failed password for invalid user admin from 203.0.113.42 port 41109 ssh2
+Dec  9 10:15:09 server sshd[2244]: Failed password for root from 203.0.113.42 port 41112 ssh2
+Dec  9 10:15:11 server sshd[2245]: Failed password for root from 203.0.113.42 port 41115 ssh2
