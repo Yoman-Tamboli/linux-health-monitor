@@ -25,7 +25,7 @@ A lightweight, automated Bash monitoring tool for Linux servers that tracks syst
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Yoman-Tamboli/linux-health-monitor.git](https://github.com/Yoman-Tamboli/linux-health-monitor.git)
+   git clone https://github.com/Yoman-Tamboli/linux-health-monitor.git
    cd linux-health-monitor
    ```
 
